@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Landing Page - SkillCraft Task 01</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav" id="nav">
+    <div class="brand">
+      <div class="logo"></div>
+      <span>SkillCraft</span>
+    </div>
+
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamburger">
+      ☰
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#features" class="mobile-link">Features</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="left">
+      <h1 class="title">Responsive Landing Page</h1>
+      <p class="subtitle">
+        Interactive navigation menu with color change on scroll and hover effects.
+      </p>
+      <a class="cta" href="#features">Explore Features</a>
+    </div>
+
+    <div class="right">
+      <div class="card">
+        <h3>Task 01 — Responsive Navigation</h3>
+        <p>This page demonstrates scroll-effect nav, hover animation, and full responsiveness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <h2 class="section-title">Features</h2>
+    <p class="section-body">
+      The navigation color changes on scroll, becomes sticky, and highlights hovered items.
+    </p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About</h2>
+    <p class="section-body">
+      This landing page is designed for SkillCraft Internship Task 01.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <p class="section-body">
+      Feel free to customize this project and extend it further.
+    </p>
+  </section>
+
+  <footer>
+    © <span id="year"></span> SkillCraft Technology
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
